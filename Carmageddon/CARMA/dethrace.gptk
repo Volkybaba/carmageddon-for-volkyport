@@ -1,0 +1,37 @@
+# dethrace_v7.gptk - Carmageddon 1 / Dethrace v0.11.0 (RG353V)
+# v6 + R1 kokpit kamerasi (Volkan istegi 2026-11-27)
+# Kamera acisi (bakma tuslari Q/W/E/M + pratcam) kaldirildi:
+# surus sirasinda hicbir tus kamera acisini degistirmiyor
+# R1 = kokpit kamerasi (C) - kamera arabanin icine sabitlenir, sallanmaz
+# L joystick = surus (yukari=gaz, asagi=fren/geri, sol/sag=direksiyon)
+# D-pad = ok tuslari (surus yedegi + menude gezinme)
+# A = gaz | B = fren | X = Enter (onay) | Y = Esc (geri)
+# R1 = kokpit kamerasi (C) | R2/L3 = Space (fren) | L2 = Backspace (tamir) | L1 = Tab (harita) | R3 = Enter (onay)
+# Start = Enter | Select = Esc
+
+# --- Surus (L joystick + A/B + D-pad) ---
+a = up
+b = "space"
+left_analog_up = up
+left_analog_down = down
+left_analog_left = left
+left_analog_right = right
+deadzone = 8500
+
+# --- D-pad: ok tuslari (surus + menu) ---
+up = up
+down = down
+left = left
+right = right
+
+# --- Diger tuslar ---
+x = enter
+y = esc
+r1 = "c"
+r3 = enter
+r2 = "space"
+l2 = "backspace"
+l1 = "tab"
+l3 = "space"
+start = enter
+select = esc

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+  <game>
+    <path>./Carmageddon.sh</path>
+    <name>Carmageddon</name>
+    <image>./Carmageddon/screenshot.png</image>
+    <desc>Carmageddon (1997, Stainless Software) running on the Dethrace open-source reimplementation (GPL-3.0), native aarch64 port (SDL2-backend GLES shim, no Vulkan). No game data included.</desc>
+    <releasedate>19970630T000000</releasedate>
+    <developer>Stainless Software (Dethrace)</developer>
+    <publisher>SCi</publisher>
+    <genre>Racing</genre>
+  </game>
+</gameList>
