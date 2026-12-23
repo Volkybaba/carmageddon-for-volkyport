@@ -2,6 +2,8 @@
 
 # Carmageddon (Volkyport)
 
+![Screenshot](screenshot.png)
+
 Carmageddon (1997, Stainless Software) — Dethrace açık kaynak sürümüyle RG353V'de çalışır.
 
 ## Oyun dosyaları DAHİL DEĞİLDİR
