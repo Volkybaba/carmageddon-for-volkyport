@@ -121,3 +121,96 @@ O Splat Pack (CARSPLAT) não está incluído; se você o possui, copie-o para a 
 
 - O Dethrace v0.11.0 é a reimplementação de código aberto (GPL-3.0), que roda com o SDL2 do dispositivo.
 - Os saves vão para a pasta `Carmageddon/CARMA/`.
+
+---
+
+## 中文
+
+Carmageddon (1997, Stainless Software) — 通过 Dethrace 开源重制版在 RG353V 上运行。
+
+### 游戏文件不包含在内
+
+此软件包不包含游戏文件。你需要自己的 Carmageddon 副本（GOG 版本）。
+
+安装：
+1. 从 Volkyport 安装此移植版。
+2. 将你的 GOG Carmageddon 文件复制到 `Carmageddon/CARMA` 文件夹（DATA 和 MUSIC 文件夹以及 CARMA.EXE 必须直接位于 CARMA 内）。
+3. 不要覆盖 DATA/KEYMAP_0.TXT — 此移植版附带了与手柄配置匹配的方向键版本。
+4. 启动游戏。
+
+Splat Pack (CARSPLAT) 不包含在内；如果你拥有它，请将其复制到 `Carmageddon/CARSPLAT` 文件夹。
+
+### 操作
+
+- 左摇杆：转向（方向键）
+- D-pad：转向（方向键）
+- A：油门 (Up)，B：刹车 (Space)，X：确认 (Enter)，Y：返回 (Esc)
+- R1：驾驶舱视角 (C)，L1：Tab，L2：返回 (Backspace)，R2：刹车 (Space)
+- Start：Enter，Select：Esc
+
+### 说明
+
+- Dethrace v0.11.0 是开源（GPL-3.0）重制版，通过设备的 SDL2 运行。
+- 存档写入 `Carmageddon/CARMA/` 文件夹。
+
+---
+
+## 日本語
+
+Carmageddon (1997, Stainless Software) — Dethrace オープンソース再実装で RG353V 上で動作します。
+
+### ゲームファイルは含まれていません
+
+このパッケージにはゲームファイルは含まれていません。自分の Carmageddon（GOG 版）が必要です。
+
+インストール：
+1. Volkyport からこのポートをインストールします。
+2. GOG Carmageddon のファイルを `Carmageddon/CARMA` フォルダーにコピーします（DATA と MUSIC フォルダーおよび CARMA.EXE が CARMA の直下にある必要があります）。
+3. DATA/KEYMAP_0.TXT を上書きしないでください — このポートにはゲームパッドプロファイルに合った矢印キー版が含まれています。
+4. ゲームを起動します。
+
+Splat Pack (CARSPLAT) は含まれていません。お持ちの場合は `Carmageddon/CARSPLAT` フォルダーにコピーしてください。
+
+### 操作
+
+- 左スティック：ステアリング（矢印キー）
+- D-pad：ステアリング（矢印キー）
+- A：アクセル (Up)、B：ブレーキ (Space)、X：決定 (Enter)、Y：戻る (Esc)
+- R1：コックピットカメラ (C)、L1：Tab、L2：戻る (Backspace)、R2：ブレーキ (Space)
+- Start：Enter、Select：Esc
+
+### 注意
+
+- Dethrace v0.11.0 はオープンソース（GPL-3.0）の再実装で、デバイスの SDL2 を通して動作します。
+- セーブは `Carmageddon/CARMA/` フォルダーに保存されます。
+
+---
+
+## 한국어
+
+Carmageddon (1997, Stainless Software) — Dethrace 오픈 소스 재구현을 통해 RG353V에서 실행됩니다.
+
+### 게임 파일은 포함되어 있지 않습니다
+
+이 패키지에는 게임 파일이 포함되어 있지 않습니다. 본인의 Carmageddon 사본(GOG 버전)이 필요합니다.
+
+설치:
+1. Volkyport에서 이 포트를 설치합니다.
+2. GOG Carmageddon 파일을 `Carmageddon/CARMA` 폴더에 복사합니다 (DATA와 MUSIC 폴더, CARMA.EXE가 CARMA 바로 안에 있어야 합니다).
+3. DATA/KEYMAP_0.TXT를 덮어쓰지 마세요 — 이 포트에는 게임패드 프로필에 맞는 방향키 버전이 포함되어 있습니다.
+4. 게임을 실행합니다.
+
+Splat Pack (CARSPLAT)은 포함되어 있지 않습니다. 보유하고 있다면 `Carmageddon/CARSPLAT` 폴더에 복사하세요.
+
+### 조작
+
+- 왼쪽 스틱: 조향 (방향키)
+- D-pad: 조향 (방향키)
+- A: 가속 (Up), B: 브레이크 (Space), X: 확인 (Enter), Y: 뒤로 (Esc)
+- R1: 조종석 카메라 (C), L1: Tab, L2: 뒤로 (Backspace), R2: 브레이크 (Space)
+- Start: Enter, Select: Esc
+
+### 참고
+
+- Dethrace v0.11.0은 오픈 소스(GPL-3.0) 재구현이며, 기기의 SDL2를 통해 실행됩니다.
+- 저장은 `Carmageddon/CARMA/` 폴더에 기록됩니다.
